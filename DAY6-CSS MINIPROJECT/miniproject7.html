@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .container {
+            width: 90%;
+            margin: 40px auto;
+        }
+        header {
+            background: linear-gradient(to left,#2c7a7b, #285e61);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 4px solid #ccc;
+        }       
+        .about-section {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+            margin: 30px 0;
+            padding: 20px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .about-text {   
+            padding: 20px;
+        }
+        .about-image {     
+            text-align: center;
+            padding: 20px;
+        }
+        .about-image img {
+            max-width: 50%;
+            border-radius: 8px;
+            border: 2px solid #ccc;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        footer {
+            text-align: center;
+            background-color: black;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+            text-shadow: 1px 1px 2px #444;
+        }
+    </style>
+</head>
+
+<body>
+    /*Mini Project 7: About Us Section
+    Project Name: about-us
+    Description: Build an “About Us” section with company info and mission.
+    Features:
+     Header with gradient background and title.
+     Two-column layout for text and image using flexbox.
+     Use padding for inner content and margin between sections.
+     Add border for separation lines. */
+
+    <header>
+        <h2>About Us</h2>
+        <p>Private & Confidential : Vetri Technology Solutions</p>
+    </header>
+    <div class="about-section">
+        <div class="about-text">
+            <h3>Our Mission</h3>
+            <p>
+                We are committed to delivering 100% IT Training with Placements.
+                With over 32 successful batches, we empower students and professionals
+                to achieve their career goals through hands-on learning and expert guidance.
+            </p>
+        </div>
+        <div class="about-image">
+            <img src="VIT - LOGO.jpg" alt="Company Image">
+        </div>
+    </div>    
+    <footer>
+        <p>&copy; 2025 Vetri Technology Solutions. All Rights Reserved.</p>
+    </footer>
+    </div>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100%;
+            height: auto;
+        }
+
+        .header {
+            text-align: center;
+            background:linear-gradient(to right,rgb(30, 224, 108));
+            height: 60px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        section{
+            padding: 20px;
+            display: flex;
+            flex-direction:column;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+        section h3{
+            text-align: center;
+        }
+        .card-container{
+            display: flex;
+            flex-direction:row;            
+            gap:20px;
+            width: 90%;
+         
+
+        }
+        .service-card{
+            display: flex;
+            flex-direction:column;
+            justify-content: center;
+            align-items: center;
+            padding:20px;
+            border-radius: 8px;
+            background-color: gainsboro;
+            border: 2px solid gainsboro;
+            text-align: center;
+            box-shadow: 3px 3px 3px green;
+        }
+        footer {
+            text-align: center;
+            background-color: black;
+            color: white;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    /*Mini Project 4 : Services Page
+    • Header with gradient background and title.
+    • Service cards with images, borders, and shadows.
+    • Spacing managed using padding, margin, and width
+    • Footer with solid background, text-shadow, and copyright notice.*/
+
+    <div class="container">
+        <div class="header">
+            <h2>Our Services</h2>
+        </div>
+        <section>
+            <h3>What We Offer?</h3>
+            <div class="card-container">
+                <div class="service-card">
+                    <img src="bag" alt="Service 1">
+                    <h3>Web Development</h3>
+                    <p>We build modern and responsive websites tailored to your needs.</p>
+
+                </div>
+                <div class="service-card">
+                    <img src="bag" alt="Service 2">
+                    <h3>Graphic Design</h3>
+                    <p>Our design team creates stunning graphics to bring your vision to life.</p>
+
+                </div>
+                <div class="service-card">
+                    <img src="bag" alt="Service 3">
+                    <h3>SEO Optimization</h3>
+                    <p>Boost your online presence with our expert SEO optimization services.</p>
+
+                </div>
+            </div>
+        </section>
+    
+    <footer>
+        <p>&copy; 2025. Vetri Technology Solutions. All Rights Reserved.</p>
+    </footer>
+    </div>
+
+
+
+</body>
+
+</html>

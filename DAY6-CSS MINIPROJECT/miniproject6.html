@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .container{
+            width: 90%;
+            height: 100%;
+            margin: 40px auto;
+            text-align: center;
+
+        }
+        .team-grid{
+            display: flex;
+            justify-content: center;
+            align-items:stretch;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .team-card{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 3px solid darkgoldenrod;
+            background-color: lightpink;
+            box-shadow: 3px 3px 3px darkorange;
+            margin: 5px;
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+           
+        }
+    </style>
+</head>
+
+<body>
+    /*Mini Project 6: Team Members Grid
+    Project Name: team-members
+    Description: Display profiles of team members in a grid format.
+    Features:
+     Use margin between profile cards.
+     Include photo, name, and designation inside each card.
+     Use box-shadow and background-color for clean design.
+     Style with consistent width and padding inside each card. */
+    <div class="container">
+        <h2>Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="tanu.jpg" alt="Team Member 1">
+                <h3>John Doe</h3>
+                <p>Web Developer</p>
+            </div>
+            <div class="team-card">
+                <img src="tharu.jpg" alt="Team Member 2">
+                <h3>Jane Smith</h3>
+                <p>Graphic Designer</p>
+            </div>
+            <div class="team-card">
+                <img src="thiya.jpg" alt="Team Member 3">
+                <h3>Michael Lee</h3>
+                <p>SEO Specialist</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
